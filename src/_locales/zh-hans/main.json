@@ -166,5 +166,9 @@
   "ChatGLM (Emohaa)": "ChatGLM (Emohaa, 专业情绪咨询)",
   "ChatGLM (CharGLM-3)": "ChatGLM (CharGLM-3, 角色扮演)",
   "Crop Text to ensure the input tokens do not exceed the model's limit": "裁剪文本以确保输入token不超过模型限制",
-  "Thinking Content": "思考内容"
+  "Thinking Content": "思考内容",
+  "Floating Window Width (px)": "浮动窗口宽度 (像素)",
+  "Floating Window Height (px)": "浮动窗口高度 (像素)",
+  "Independent Window Width (px)": "独立窗口宽度 (像素)",
+  "Independent Window Height (px)": "独立窗口高度 (像素)"
 }

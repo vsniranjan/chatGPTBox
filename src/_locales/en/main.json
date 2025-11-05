@@ -160,5 +160,9 @@
   "Type": "Type",
   "Mode": "Mode",
   "Custom": "Custom",
-  "Crop Text to ensure the input tokens do not exceed the model's limit": "Crop Text to ensure the input tokens do not exceed the model's limit"
+  "Crop Text to ensure the input tokens do not exceed the model's limit": "Crop Text to ensure the input tokens do not exceed the model's limit",
+  "Floating Window Width (px)": "Floating Window Width (px)",
+  "Floating Window Height (px)": "Floating Window Height (px)",
+  "Independent Window Width (px)": "Independent Window Width (px)",
+  "Independent Window Height (px)": "Independent Window Height (px)"
 }

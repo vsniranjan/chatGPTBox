@@ -25,7 +25,6 @@ import { Pin, WindowDesktop, XLg } from 'react-bootstrap-icons'
 import FileSaver from 'file-saver'
 import { render } from 'preact'
 import FloatingToolbar from '../FloatingToolbar'
-import { useClampWindowSize } from '../../hooks/use-clamp-window-size'
 import { getUserConfig, isUsingBingWebModel, Models } from '../../config/index.mjs'
 import { useTranslation } from 'react-i18next'
 import DeleteButton from '../DeleteButton'
@@ -59,7 +58,6 @@ function ConversationCard(props) {
   const [port, setPort] = useState(() => Browser.runtime.connect())
   const [triggered, setTriggered] = useState(!props.waitForTrigger)
   const [session, setSession] = useState(props.session)
-  const windowSize = useClampWindowSize([750, 1500], [250, 1100])
   const bodyRef = useRef(null)
   const [completeDraggable, setCompleteDraggable] = useState(false)
   const useForegroundFetch = isUsingBingWebModel(session)
@@ -546,7 +544,7 @@ function ConversationCard(props) {
         style={
           props.notClampSize
             ? { flexGrow: 1 }
-            : { maxHeight: windowSize[1] * 0.55 + 'px', resize: 'vertical' }
+            : { maxHeight: config.floatingWindowHeight + 'px', resize: 'vertical' }
         }
       >
         {conversationItemData.map((data, idx) => (

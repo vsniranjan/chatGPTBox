@@ -621,6 +621,58 @@ export function GeneralPart({ config, updateConfig, setTabIndex }) {
         {t('Focus to input box after answering')}
       </label>
       <label>
+        <legend>{t('Floating Window Width (px)')}</legend>
+        <input
+          type="number"
+          min="300"
+          max="2000"
+          value={config.floatingWindowWidth}
+          onChange={(e) => {
+            const value = parseInt(e.target.value) || 600
+            updateConfig({ floatingWindowWidth: value })
+          }}
+        />
+      </label>
+      <label>
+        <legend>{t('Floating Window Height (px)')}</legend>
+        <input
+          type="number"
+          min="200"
+          max="2000"
+          value={config.floatingWindowHeight}
+          onChange={(e) => {
+            const value = parseInt(e.target.value) || 600
+            updateConfig({ floatingWindowHeight: value })
+          }}
+        />
+      </label>
+      <label>
+        <legend>{t('Independent Window Width (px)')}</legend>
+        <input
+          type="number"
+          min="300"
+          max="2000"
+          value={config.independentWindowWidth}
+          onChange={(e) => {
+            const value = parseInt(e.target.value) || 500
+            updateConfig({ independentWindowWidth: value })
+          }}
+        />
+      </label>
+      <label>
+        <legend>{t('Independent Window Height (px)')}</legend>
+        <input
+          type="number"
+          min="200"
+          max="2000"
+          value={config.independentWindowHeight}
+          onChange={(e) => {
+            const value = parseInt(e.target.value) || 650
+            updateConfig({ independentWindowHeight: value })
+          }}
+        />
+      </label>
+      <label>
         <input
           type="checkbox"
           checked={config.cropText}

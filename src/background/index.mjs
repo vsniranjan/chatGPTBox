@@ -211,8 +211,8 @@ Browser.runtime.onMessage.addListener(async (message, sender) => {
         await Browser.windows.create({
           url: url,
           type: 'popup',
-          width: 500,
-          height: 650,
+          width: config.independentWindowWidth,
+          height: config.independentWindowHeight,
         })
       break
     }

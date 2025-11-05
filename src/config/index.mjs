@@ -501,6 +501,12 @@ export const defaultConfig = {
   alwaysPinWindow: false,
   focusAfterAnswer: true,
 
+  // popup size settings
+  floatingWindowWidth: 600,
+  floatingWindowHeight: 600,
+  independentWindowWidth: 500,
+  independentWindowHeight: 650,
+
   apiKey: '', // openai ApiKey
 
   azureApiKey: '',
